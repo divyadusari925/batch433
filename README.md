@@ -4,6 +4,7 @@ This project detects license plates in an image using a custom-trained YOLO mode
 
 #### Requirements
 Install the following dependencies:
+
 pip install ultralytics opencv-python matplotlib easyocr
 
 #### Project Structure
