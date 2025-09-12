@@ -72,5 +72,6 @@ else:
 
 #### Example Output
 Detected Plate: AP28DS1234 (Confidence: 0.89)
+
 Detected Plate: KA05MH5678 (Confidence: 0.92)
 
